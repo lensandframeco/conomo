@@ -1,0 +1,6 @@
+# Conomo
+
+> A personal journal for publishing stories and photos in an Instagram-like feed
+
+## URL
+https://www.makeitglow.co/sites/conomo
